@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+	<!-- informasi tambahan -->
+	<head>
+	<meta charset=UTF-8>
+	  <meta name="viewport" content="width=device-width,intial-scale=1.0">
+	  <title>Belajar HTML: Navbar</title>
+	  <style>
+	  .navbar {
+		background-color: maroon;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 10px 25px;
+	}
+	  .logo {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+	  .logo img {
+			width: 75px;
+	}
+	  .text-logo {
+		display: flex;
+		flex-direction: column;
+		line-height: 1.1;
+	}
+	  .judul {
+		font-weight: bold;
+		font-size: 18px;
+		color: khaki;
+	}
+	  .subjudul {
+		font-size: 14px;
+		color: white;
+	}
+	  .menu	{
+		list-style: none;
+		display: flex;
+		gap: 20px;
+	}
+	  .menu a {
+		color: white;
+		text-decoration: none;
+	}
+	  .menu a:hover {
+		color:brown;
+	}
+	.menu li a {
+	color : #add;
+	text-decoration: none;
+	font-size: 16px;
+	transition: 0.3s;
+	
+	background-color: white; /*tambahkan ini untuk menjadikn tombol*/
+	color : maroon;
+	padding:10px 20px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	.menu li a:hover {
+		backgraound-color: yellow;
+		color:black;
+	}
+	.card {
+			width: 150px;
+			border: 1px solid black;
+			border-radius: 10px;
+			box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+			overflow: hidden;
+			text-align: center;
+			margin: 5px;
+		}
+		.card-img {
+			width: 100%;
+			height: 100px;
+			border-radius: 10px;
+		}
+		.card-title {
+			font-size:18px;
+			margin:10px 0 5px;
+		}
+		.card-subtitle {
+			font-size:10px;
+			margin:10px 0 5px;
+			color: #555;
+		}
+		#card-btn {
+			background-color: maroon;
+			color : white;
+			border: none;
+			padding: 10px 15px;
+			border-radius: 5px;
+			cursor: pointer;
+			margin: 10px 0 15px;
+			
+		}
+		.container {
+			display:flex;
+			flex-wrap: wrap;
+			gap: 20px;
+			
+			justify-content: center;
+			padding-top: 20px;
+		}
+	  </style>
+	</head>
+	<body>
+	
+<nav class="navbar">
+	<div class="logo">
+		<img src="img/logo 1.png" alt="logoWikrama">
+		<div class="text-logo">
+			<div class="judul">Perpustakaan</div>
+			<div class="subjudul">Wikrama</div>
+		</div>
+	</div>
+	<ul class="menu">
+		<li><a href="#">Dashboard</a></li>
+		<li><a href="#">Buku</a></li>
+		<li><a href="#">Peminjaman</a></li>
+		<li><a href="#">Pengguna</a></li>
+	</ul>
+	</nav> 
+		<center>Daftar Kunjungan<center>
+		<div class="container">
+	   <div class="card">
+			<img class="card-img" src="fotoaja.png">
+			<h3 class="card-title">
+				Nawang Pratiwi
+			</h3 class="card-subtitle">
+			<p>
+				@knntea_
+			</p>
+			<button id="card-btn">
+				Lihat Profil
+			</button>
+	  </div>
+	  
+	  <div class="card">
+			<img class="card-img" src="fotoaja.png">
+			<h3 class="card-title">
+				Karin Aninda Pratiwi
+			</h3 class="card-subtitle">
+			<p>
+				@knntea_
+			</p>
+			<button id="card-btn">
+				Lihat Profil
+			</button>
+	  </div>
+	  
+	  <div class="card">
+			<img class="card-img" src="fotoaja.png">
+			<h3 class="card-title">
+				Kinanti Catur Pratiwi
+			</h3 class="card-subtitle">
+			<p>
+				@knntea_
+			</p>
+			<button id="card-btn">
+				Lihat Profil
+			</button>
+	  </div>
+	  </div>
+	</body>
+</html>
